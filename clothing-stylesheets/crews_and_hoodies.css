@@ -93,6 +93,11 @@
     border-radius: 16px;
 }
 
+.crews-and-hoodies-container .caps-gallery-left img {
+    object-fit: contain;
+    object-position: 55% center;
+}
+
 .crews-and-hoodies-container .caps-gallery-frame img {
     object-fit: cover;
 }
